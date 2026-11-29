@@ -1,0 +1,3655 @@
+{
+ "day": "2026-11-29",
+ "generatedAt": 1795915477320,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560656,
+   "kickoff": "2026-11-29T15:00:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 62,
+    "name": "Everton",
+    "fullName": "Everton FC",
+    "table": {
+     "total": {
+      "position": 9,
+      "playedGames": 11,
+      "won": 4,
+      "draw": 4,
+      "lost": 3,
+      "points": 16,
+      "goalsFor": 12,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLLWWL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 0.67,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.25,
+      "away": 1.5,
+      "total": 1.4
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     }
+    }
+   },
+   "away": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "table": {
+     "total": {
+      "position": 4,
+      "playedGames": 11,
+      "won": 6,
+      "draw": 3,
+      "lost": 2,
+      "points": 21,
+      "goalsFor": 18,
+      "goalsAgainst": 10
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLWWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 3.2,
+      "total": 2.6
+     },
+     "goalsAgainstAvg": {
+      "home": 1.4,
+      "away": 1.6,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 100,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 20,
+      "away": 80,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-19",
+     "home": "Everton",
+     "away": "Liverpool",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-09-20",
+     "home": "Liverpool",
+     "away": "Everton",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-04-02",
+     "home": "Liverpool",
+     "away": "Everton",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-02-12",
+     "home": "Everton",
+     "away": "Liverpool",
+     "score": "2-2"
+    },
+    {
+     "date": "2024-04-24",
+     "home": "Everton",
+     "away": "Liverpool",
+     "score": "2-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560657,
+   "kickoff": "2026-11-29T17:05:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 63,
+    "name": "Fulham",
+    "fullName": "Fulham FC",
+    "table": {
+     "total": {
+      "position": 17,
+      "playedGames": 11,
+      "won": 2,
+      "draw": 5,
+      "lost": 4,
+      "points": 11,
+      "goalsFor": 11,
+      "goalsAgainst": 13
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWWDDD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.25,
+      "away": 0.67,
+      "total": 0.9
+     },
+     "goalsAgainstAvg": {
+      "home": 1.25,
+      "away": 0.83,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 33,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 50,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 1044,
+    "name": "Bournemouth",
+    "fullName": "AFC Bournemouth",
+    "table": {
+     "total": {
+      "position": 7,
+      "playedGames": 11,
+      "won": 5,
+      "draw": 3,
+      "lost": 3,
+      "points": 18,
+      "goalsFor": 18,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWWWWW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 2.0,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 0.67,
+      "away": 2.0,
+      "total": 1.2
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 25,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 17,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 17,
+      "away": 100,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 33,
+      "away": 75,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-09",
+     "home": "Fulham",
+     "away": "Bournemouth",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-10-03",
+     "home": "Bournemouth",
+     "away": "Fulham",
+     "score": "3-1"
+    },
+    {
+     "date": "2025-04-14",
+     "home": "Bournemouth",
+     "away": "Fulham",
+     "score": "1-0"
+    },
+    {
+     "date": "2024-12-29",
+     "home": "Fulham",
+     "away": "Bournemouth",
+     "score": "2-2"
+    },
+    {
+     "date": "2024-02-10",
+     "home": "Fulham",
+     "away": "Bournemouth",
+     "score": "3-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560659,
+   "kickoff": "2026-11-29T17:05:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 397,
+    "name": "Brighton Hove",
+    "fullName": "Brighton & Hove Albion FC",
+    "table": {
+     "total": {
+      "position": 2,
+      "playedGames": 11,
+      "won": 7,
+      "draw": 1,
+      "lost": 3,
+      "points": 22,
+      "goalsFor": 26,
+      "goalsAgainst": 9
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWLWWL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.75,
+      "away": 1.83,
+      "total": 2.2
+     },
+     "goalsAgainstAvg": {
+      "home": 0.25,
+      "away": 1.33,
+      "total": 0.9
+     },
+     "cleanSheetPct": {
+      "home": 75,
+      "away": 50,
+      "total": 60
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 33,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     }
+    }
+   },
+   "away": {
+    "id": 67,
+    "name": "Newcastle",
+    "fullName": "Newcastle United FC",
+    "table": {
+     "total": {
+      "position": 13,
+      "playedGames": 11,
+      "won": 3,
+      "draw": 4,
+      "lost": 4,
+      "points": 13,
+      "goalsFor": 15,
+      "goalsAgainst": 18
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLWLDD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.2,
+      "away": 1.4,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.4,
+      "away": 1.8,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-02",
+     "home": "Newcastle",
+     "away": "Brighton Hove",
+     "score": "3-1"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "Brighton Hove",
+     "away": "Newcastle",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-05-04",
+     "home": "Brighton Hove",
+     "away": "Newcastle",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-10-19",
+     "home": "Newcastle",
+     "away": "Brighton Hove",
+     "score": "0-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560660,
+   "kickoff": "2026-11-29T17:05:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 71,
+    "name": "Sunderland",
+    "fullName": "Sunderland AFC",
+    "table": {
+     "total": {
+      "position": 18,
+      "playedGames": 11,
+      "won": 2,
+      "draw": 3,
+      "lost": 6,
+      "points": 9,
+      "goalsFor": 8,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLDLWD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.4,
+      "away": 1.0,
+      "total": 0.7
+     },
+     "goalsAgainstAvg": {
+      "home": 0.8,
+      "away": 2.2,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     },
+     "over25Pct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "bttsPct": {
+      "home": 0,
+      "away": 60,
+      "total": 30
+     }
+    }
+   },
+   "away": {
+    "id": 73,
+    "name": "Tottenham",
+    "fullName": "Tottenham Hotspur FC",
+    "table": {
+     "total": {
+      "position": 10,
+      "playedGames": 11,
+      "won": 4,
+      "draw": 3,
+      "lost": 4,
+      "points": 15,
+      "goalsFor": 12,
+      "goalsAgainst": 11
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWWWLW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 0.75,
+      "total": 1.2
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 0.5,
+      "total": 0.8
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 33,
+      "away": 0,
+      "total": 20
+     },
+     "bttsPct": {
+      "home": 33,
+      "away": 25,
+      "total": 30
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-12",
+     "home": "Sunderland",
+     "away": "Tottenham",
+     "score": "1-0"
+    },
+    {
+     "date": "2026-01-04",
+     "home": "Tottenham",
+     "away": "Sunderland",
+     "score": "1-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560661,
+   "kickoff": "2026-11-29T17:05:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 354,
+    "name": "Crystal Palace",
+    "fullName": "Crystal Palace FC",
+    "table": {
+     "total": {
+      "position": 20,
+      "playedGames": 11,
+      "won": 2,
+      "draw": 1,
+      "lost": 8,
+      "points": 7,
+      "goalsFor": 12,
+      "goalsAgainst": 27
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLLLL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.4,
+      "away": 1.0,
+      "total": 1.2
+     },
+     "goalsAgainstAvg": {
+      "home": 2.6,
+      "away": 2.4,
+      "total": 2.5
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 60,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 40,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 322,
+    "name": "Hull City",
+    "fullName": "Hull City AFC",
+    "table": {
+     "total": {
+      "position": 12,
+      "playedGames": 11,
+      "won": 3,
+      "draw": 5,
+      "lost": 3,
+      "points": 14,
+      "goalsFor": 13,
+      "goalsAgainst": 11
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLDDLW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.4,
+      "away": 0.8,
+      "total": 1.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.2,
+      "total": 1.1
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560654,
+   "kickoff": "2026-11-29T19:30:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "table": {
+     "total": {
+      "position": 1,
+      "playedGames": 11,
+      "won": 9,
+      "draw": 1,
+      "lost": 1,
+      "points": 28,
+      "goalsFor": 17,
+      "goalsAgainst": 7
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWWWDD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.8,
+      "away": 1.6,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 0.4,
+      "away": 1.0,
+      "total": 0.7
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "table": {
+     "total": {
+      "position": 3,
+      "playedGames": 11,
+      "won": 7,
+      "draw": 1,
+      "lost": 3,
+      "points": 22,
+      "goalsFor": 22,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLWLDD",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.17,
+      "away": 2.0,
+      "total": 2.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.83,
+      "away": 1.75,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 25,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 17,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 67,
+      "away": 100,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 83,
+      "away": 75,
+      "total": 80
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-19",
+     "home": "Man City",
+     "away": "Arsenal",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-09-21",
+     "home": "Arsenal",
+     "away": "Man City",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-02-02",
+     "home": "Arsenal",
+     "away": "Man City",
+     "score": "5-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Eredivisie",
+   "fixtureId": 558827,
+   "kickoff": "2026-11-29T14:15:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 680,
+    "name": "Den Haag",
+    "fullName": "ADO Den Haag",
+    "table": {
+     "total": {
+      "position": 17,
+      "playedGames": 13,
+      "won": 2,
+      "draw": 3,
+      "lost": 8,
+      "points": 9,
+      "goalsFor": 16,
+      "goalsAgainst": 28
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWLLWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 0.8,
+      "total": 1.4
+     },
+     "goalsAgainstAvg": {
+      "home": 1.8,
+      "away": 2.0,
+      "total": 1.9
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 60,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 40,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 676,
+    "name": "Utrecht",
+    "fullName": "FC Utrecht",
+    "table": {
+     "total": {
+      "position": 15,
+      "playedGames": 13,
+      "won": 3,
+      "draw": 3,
+      "lost": 7,
+      "points": 12,
+      "goalsFor": 23,
+      "goalsAgainst": 37
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWDLLL",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 1.5,
+      "total": 1.8
+     },
+     "goalsAgainstAvg": {
+      "home": 2.83,
+      "away": 2.75,
+      "total": 2.8
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 25,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 83,
+      "away": 100,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 75,
+      "total": 90
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2021-04-04",
+     "home": "Den Haag",
+     "away": "Utrecht",
+     "score": "1-4"
+    },
+    {
+     "date": "2020-12-06",
+     "home": "Utrecht",
+     "away": "Den Haag",
+     "score": "1-1"
+    },
+    {
+     "date": "2020-01-24",
+     "home": "Utrecht",
+     "away": "Den Haag",
+     "score": "4-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Eredivisie",
+   "fixtureId": 558821,
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 1920,
+    "name": "Sittard",
+    "fullName": "Fortuna Sittard",
+    "table": {
+     "total": {
+      "position": 7,
+      "playedGames": 13,
+      "won": 6,
+      "draw": 5,
+      "lost": 2,
+      "points": 23,
+      "goalsFor": 21,
+      "goalsAgainst": 20
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DDWDDW",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.25,
+      "away": 1.83,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 2.0,
+      "away": 1.17,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 67,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 673,
+    "name": "Heerenveen",
+    "fullName": "SC Heerenveen",
+    "table": {
+     "total": {
+      "position": 6,
+      "playedGames": 13,
+      "won": 7,
+      "draw": 3,
+      "lost": 3,
+      "points": 24,
+      "goalsFor": 27,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWWWWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.4,
+      "away": 2.4,
+      "total": 2.4
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 1.4,
+      "total": 1.3
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 80,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-25",
+     "home": "Heerenveen",
+     "away": "Sittard",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-11-08",
+     "home": "Sittard",
+     "away": "Heerenveen",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-02-01",
+     "home": "Heerenveen",
+     "away": "Sittard",
+     "score": "2-2"
+    },
+    {
+     "date": "2024-11-02",
+     "home": "Sittard",
+     "away": "Heerenveen",
+     "score": "3-0"
+    },
+    {
+     "date": "2024-02-03",
+     "home": "Sittard",
+     "away": "Heerenveen",
+     "score": "3-3"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Eredivisie",
+   "fixtureId": 558824,
+   "kickoff": "2026-11-29T16:30:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "table": {
+     "total": {
+      "position": 5,
+      "playedGames": 13,
+      "won": 7,
+      "draw": 4,
+      "lost": 2,
+      "points": 25,
+      "goalsFor": 38,
+      "goalsAgainst": 20
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DDLLLL",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.33,
+      "away": 2.0,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 1.67,
+      "away": 2.5,
+      "total": 2.0
+     },
+     "cleanSheetPct": {
+      "home": 17,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 33,
+      "away": 25,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 75,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 678,
+    "name": "Ajax",
+    "fullName": "AFC Ajax",
+    "table": {
+     "total": {
+      "position": 2,
+      "playedGames": 13,
+      "won": 8,
+      "draw": 4,
+      "lost": 1,
+      "points": 28,
+      "goalsFor": 35,
+      "goalsAgainst": 15
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWWWDW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.17,
+      "away": 3.5,
+      "total": 2.7
+     },
+     "goalsAgainstAvg": {
+      "home": 1.17,
+      "away": 1.5,
+      "total": 1.3
+     },
+     "cleanSheetPct": {
+      "home": 33,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 67,
+      "away": 100,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 67,
+      "away": 100,
+      "total": 80
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-22",
+     "home": "Feyenoord",
+     "away": "Ajax",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-12-14",
+     "home": "Ajax",
+     "away": "Feyenoord",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-02-02",
+     "home": "Ajax",
+     "away": "Feyenoord",
+     "score": "2-1"
+    },
+    {
+     "date": "2024-10-30",
+     "home": "Feyenoord",
+     "away": "Ajax",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-04-07",
+     "home": "Feyenoord",
+     "away": "Ajax",
+     "score": "6-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Eredivisie",
+   "fixtureId": 558823,
+   "kickoff": "2026-11-29T18:45:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 684,
+    "name": "Zwolle",
+    "fullName": "PEC Zwolle",
+    "table": {
+     "total": {
+      "position": 12,
+      "playedGames": 13,
+      "won": 4,
+      "draw": 3,
+      "lost": 6,
+      "points": 15,
+      "goalsFor": 16,
+      "goalsAgainst": 25
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWDWDW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.2,
+      "away": 1.4,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 2.4,
+      "away": 1.6,
+      "total": 2.0
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 682,
+    "name": "AZ",
+    "fullName": "AZ",
+    "table": {
+     "total": {
+      "position": 4,
+      "playedGames": 13,
+      "won": 8,
+      "draw": 2,
+      "lost": 3,
+      "points": 26,
+      "goalsFor": 29,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDLLWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.2,
+      "away": 2.0,
+      "total": 2.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.6,
+      "away": 1.6,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-01-17",
+     "home": "Zwolle",
+     "away": "AZ",
+     "score": "3-1"
+    },
+    {
+     "date": "2025-09-24",
+     "home": "AZ",
+     "away": "Zwolle",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-02-09",
+     "home": "AZ",
+     "away": "Zwolle",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-09-20",
+     "home": "Zwolle",
+     "away": "AZ",
+     "score": "1-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Eredivisie",
+   "fixtureId": 558822,
+   "kickoff": "2026-11-29T22:00:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 1915,
+    "name": "NEC",
+    "fullName": "NEC",
+    "table": {
+     "total": {
+      "position": 13,
+      "playedGames": 13,
+      "won": 3,
+      "draw": 5,
+      "lost": 5,
+      "points": 14,
+      "goalsFor": 21,
+      "goalsAgainst": 25
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DDDLWL",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 1.0,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 2.33,
+      "away": 1.75,
+      "total": 2.1
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 50,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 83,
+      "away": 50,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 50,
+      "total": 80
+     }
+    }
+   },
+   "away": {
+    "id": 666,
+    "name": "Twente",
+    "fullName": "FC Twente '65",
+    "table": {
+     "total": {
+      "position": 3,
+      "playedGames": 13,
+      "won": 8,
+      "draw": 3,
+      "lost": 2,
+      "points": 27,
+      "goalsFor": 32,
+      "goalsAgainst": 13
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLWWDW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.83,
+      "away": 3.5,
+      "total": 2.5
+     },
+     "goalsAgainstAvg": {
+      "home": 1.17,
+      "away": 0.75,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 67,
+      "away": 50,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 67,
+      "away": 50,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-25",
+     "home": "Twente",
+     "away": "NEC",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "NEC",
+     "away": "Twente",
+     "score": "3-3"
+    },
+    {
+     "date": "2025-02-23",
+     "home": "Twente",
+     "away": "NEC",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-08-10",
+     "home": "NEC",
+     "away": "Twente",
+     "score": "1-2"
+    },
+    {
+     "date": "2024-01-20",
+     "home": "NEC",
+     "away": "Twente",
+     "score": "1-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "La Liga",
+   "fixtureId": 564761,
+   "kickoff": "2026-11-29T16:00:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 95,
+    "name": "Valencia",
+    "fullName": "Valencia CF",
+    "table": {
+     "total": {
+      "position": 17,
+      "playedGames": 13,
+      "won": 3,
+      "draw": 3,
+      "lost": 7,
+      "points": 12,
+      "goalsFor": 9,
+      "goalsAgainst": 20
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DDLWLW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.6,
+      "away": 1.0,
+      "total": 0.8
+     },
+     "goalsAgainstAvg": {
+      "home": 2.6,
+      "away": 0.6,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 60,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 20,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     }
+    }
+   },
+   "away": {
+    "id": 79,
+    "name": "Osasuna",
+    "fullName": "CA Osasuna",
+    "table": {
+     "total": {
+      "position": 14,
+      "playedGames": 13,
+      "won": 4,
+      "draw": 3,
+      "lost": 6,
+      "points": 15,
+      "goalsFor": 13,
+      "goalsAgainst": 23
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWLLDW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 1.0,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 0.8,
+      "away": 3.6,
+      "total": 2.2
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 0,
+      "away": 80,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-01",
+     "home": "Valencia",
+     "away": "Osasuna",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-08-24",
+     "home": "Osasuna",
+     "away": "Valencia",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-03-02",
+     "home": "Osasuna",
+     "away": "Valencia",
+     "score": "3-3"
+    },
+    {
+     "date": "2024-09-24",
+     "home": "Valencia",
+     "away": "Osasuna",
+     "score": "0-0"
+    },
+    {
+     "date": "2024-04-15",
+     "home": "Osasuna",
+     "away": "Valencia",
+     "score": "0-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "La Liga",
+   "fixtureId": 564766,
+   "kickoff": "2026-11-29T18:15:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 560,
+    "name": "Deportivo",
+    "fullName": "RC Deportivo La Coruña",
+    "table": {
+     "total": {
+      "position": 12,
+      "playedGames": 13,
+      "won": 3,
+      "draw": 6,
+      "lost": 4,
+      "points": 15,
+      "goalsFor": 16,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDLWDL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 1.17,
+      "total": 1.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.67,
+      "total": 1.4
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 17,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 67,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "table": {
+     "total": {
+      "position": 1,
+      "playedGames": 13,
+      "won": 12,
+      "draw": 0,
+      "lost": 1,
+      "points": 36,
+      "goalsFor": 51,
+      "goalsAgainst": 15
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWWWWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.2,
+      "away": 3.4,
+      "total": 3.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.8,
+      "total": 1.4
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 100,
+      "total": 100
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 100,
+      "total": 80
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "La Liga",
+   "fixtureId": 564758,
+   "kickoff": "2026-11-29T20:30:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 558,
+    "name": "Celta",
+    "fullName": "RC Celta de Vigo",
+    "table": {
+     "total": {
+      "position": 15,
+      "playedGames": 13,
+      "won": 2,
+      "draw": 7,
+      "lost": 4,
+      "points": 13,
+      "goalsFor": 11,
+      "goalsAgainst": 12
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWDLDL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.6,
+      "away": 0.4,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 0.4,
+      "away": 1.2,
+      "total": 0.8
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     }
+    }
+   },
+   "away": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "table": {
+     "total": {
+      "position": 10,
+      "playedGames": 13,
+      "won": 4,
+      "draw": 3,
+      "lost": 6,
+      "points": 15,
+      "goalsFor": 19,
+      "goalsAgainst": 18
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLWLW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 1.6,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.6,
+      "away": 1.8,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 20,
+      "away": 60,
+      "total": 40
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-26",
+     "home": "Villarreal",
+     "away": "Celta",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-08-31",
+     "home": "Celta",
+     "away": "Villarreal",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-04-23",
+     "home": "Celta",
+     "away": "Villarreal",
+     "score": "3-0"
+    },
+    {
+     "date": "2024-08-26",
+     "home": "Villarreal",
+     "away": "Celta",
+     "score": "4-3"
+    },
+    {
+     "date": "2024-05-05",
+     "home": "Celta",
+     "away": "Villarreal",
+     "score": "3-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "La Liga",
+   "fixtureId": 564764,
+   "kickoff": "2026-11-29T23:00:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 92,
+    "name": "Real Sociedad",
+    "fullName": "Real Sociedad de Fútbol",
+    "table": {
+     "total": {
+      "position": 5,
+      "playedGames": 13,
+      "won": 7,
+      "draw": 1,
+      "lost": 5,
+      "points": 22,
+      "goalsFor": 23,
+      "goalsAgainst": 23
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWWLWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.2,
+      "away": 2.8,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 2.2,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 100,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 100,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 559,
+    "name": "Sevilla FC",
+    "fullName": "Sevilla FC",
+    "table": {
+     "total": {
+      "position": 9,
+      "playedGames": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "points": 19,
+      "goalsFor": 18,
+      "goalsAgainst": 20
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLWLDD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 1.4,
+      "total": 1.2
+     },
+     "goalsAgainstAvg": {
+      "home": 0.8,
+      "away": 2.2,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 20,
+      "away": 60,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-04",
+     "home": "Sevilla FC",
+     "away": "Real Sociedad",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-10-24",
+     "home": "Real Sociedad",
+     "away": "Sevilla FC",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-03-09",
+     "home": "Real Sociedad",
+     "away": "Sevilla FC",
+     "score": "0-1"
+    },
+    {
+     "date": "2024-11-03",
+     "home": "Sevilla FC",
+     "away": "Real Sociedad",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-03-02",
+     "home": "Sevilla FC",
+     "away": "Real Sociedad",
+     "score": "3-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558517,
+   "kickoff": "2026-11-29T14:30:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 115,
+    "name": "Udinese",
+    "fullName": "Udinese Calcio",
+    "table": {
+     "total": {
+      "position": 20,
+      "playedGames": 12,
+      "won": 1,
+      "draw": 3,
+      "lost": 8,
+      "points": 6,
+      "goalsFor": 13,
+      "goalsAgainst": 26
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLDLLD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.6,
+      "away": 1.2,
+      "total": 0.9
+     },
+     "goalsAgainstAvg": {
+      "home": 2.6,
+      "away": 2.0,
+      "total": 2.3
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 99,
+    "name": "Fiorentina",
+    "fullName": "ACF Fiorentina",
+    "table": {
+     "total": {
+      "position": 16,
+      "playedGames": 12,
+      "won": 2,
+      "draw": 3,
+      "lost": 7,
+      "points": 9,
+      "goalsFor": 17,
+      "goalsAgainst": 28
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLDWDL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.4,
+      "away": 2.0,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 2.0,
+      "away": 2.2,
+      "total": 2.1
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 100,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 80,
+      "total": 90
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-02",
+     "home": "Udinese",
+     "away": "Fiorentina",
+     "score": "3-0"
+    },
+    {
+     "date": "2025-12-21",
+     "home": "Fiorentina",
+     "away": "Udinese",
+     "score": "5-1"
+    },
+    {
+     "date": "2025-05-25",
+     "home": "Udinese",
+     "away": "Fiorentina",
+     "score": "2-3"
+    },
+    {
+     "date": "2024-12-23",
+     "home": "Fiorentina",
+     "away": "Udinese",
+     "score": "1-2"
+    },
+    {
+     "date": "2024-01-14",
+     "home": "Fiorentina",
+     "away": "Udinese",
+     "score": "2-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558509,
+   "kickoff": "2026-11-29T17:00:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 471,
+    "name": "Sassuolo",
+    "fullName": "US Sassuolo Calcio",
+    "table": {
+     "total": {
+      "position": 17,
+      "playedGames": 12,
+      "won": 2,
+      "draw": 2,
+      "lost": 8,
+      "points": 8,
+      "goalsFor": 16,
+      "goalsAgainst": 31
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLLLLL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.6,
+      "away": 1.0,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 3.0,
+      "away": 2.6,
+      "total": 2.8
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 80,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "table": {
+     "total": {
+      "position": 9,
+      "playedGames": 12,
+      "won": 5,
+      "draw": 3,
+      "lost": 4,
+      "points": 18,
+      "goalsFor": 19,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLDWD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.25,
+      "away": 1.33,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 1.75,
+      "away": 2.17,
+      "total": 2.0
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 33,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 67,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-01-17",
+     "home": "Napoli",
+     "away": "Sassuolo",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-08-23",
+     "home": "Sassuolo",
+     "away": "Napoli",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-02-28",
+     "home": "Sassuolo",
+     "away": "Napoli",
+     "score": "1-6"
+    },
+    {
+     "date": "2023-08-27",
+     "home": "Napoli",
+     "away": "Sassuolo",
+     "score": "2-0"
+    },
+    {
+     "date": "2023-02-17",
+     "home": "Sassuolo",
+     "away": "Napoli",
+     "score": "0-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558512,
+   "kickoff": "2026-11-29T20:00:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "table": {
+     "total": {
+      "position": 3,
+      "playedGames": 12,
+      "won": 9,
+      "draw": 3,
+      "lost": 0,
+      "points": 30,
+      "goalsFor": 36,
+      "goalsAgainst": 11
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWLWWD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.2,
+      "away": 3.4,
+      "total": 3.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 2.2,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 0,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 100,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 100,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 5911,
+    "name": "Monza",
+    "fullName": "AC Monza",
+    "table": {
+     "total": {
+      "position": 14,
+      "playedGames": 12,
+      "won": 3,
+      "draw": 1,
+      "lost": 8,
+      "points": 10,
+      "goalsFor": 20,
+      "goalsAgainst": 25
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLLLW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 1.4,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 2.4,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 80,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 100,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2025-02-24",
+     "home": "Roma",
+     "away": "Monza",
+     "score": "4-0"
+    },
+    {
+     "date": "2024-10-06",
+     "home": "Monza",
+     "away": "Roma",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-03-02",
+     "home": "Monza",
+     "away": "Roma",
+     "score": "1-4"
+    },
+    {
+     "date": "2023-10-22",
+     "home": "Roma",
+     "away": "Monza",
+     "score": "1-0"
+    },
+    {
+     "date": "2023-05-03",
+     "home": "Monza",
+     "away": "Roma",
+     "score": "1-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558511,
+   "kickoff": "2026-11-29T22:45:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "table": {
+     "total": {
+      "position": 5,
+      "playedGames": 12,
+      "won": 8,
+      "draw": 2,
+      "lost": 2,
+      "points": 26,
+      "goalsFor": 20,
+      "goalsAgainst": 10
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWWLWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 3.4,
+      "total": 2.7
+     },
+     "goalsAgainstAvg": {
+      "home": 0.2,
+      "away": 1.6,
+      "total": 0.9
+     },
+     "cleanSheetPct": {
+      "home": 80,
+      "away": 0,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 20,
+      "away": 80,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 20,
+      "away": 80,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 109,
+    "name": "Juventus",
+    "fullName": "Juventus FC",
+    "table": {
+     "total": {
+      "position": 7,
+      "playedGames": 12,
+      "won": 6,
+      "draw": 3,
+      "lost": 3,
+      "points": 21,
+      "goalsFor": 19,
+      "goalsAgainst": 12
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWLWDW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.8,
+      "away": 1.4,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 0.8,
+      "away": 1.6,
+      "total": 1.2
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 20,
+      "away": 60,
+      "total": 40
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-21",
+     "home": "Juventus",
+     "away": "Como 1907",
+     "score": "0-2"
+    },
+    {
+     "date": "2025-10-19",
+     "home": "Como 1907",
+     "away": "Juventus",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-02-07",
+     "home": "Como 1907",
+     "away": "Juventus",
+     "score": "1-2"
+    },
+    {
+     "date": "2024-08-19",
+     "home": "Juventus",
+     "away": "Como 1907",
+     "score": "3-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Bundesliga",
+   "fixtureId": 565873,
+   "kickoff": "2026-11-29T17:30:00+03:00",
+   "matchday": 11,
+   "home": {
+    "id": 17,
+    "name": "Freiburg",
+    "fullName": "SC Freiburg",
+    "table": {
+     "total": {
+      "position": 3,
+      "playedGames": 10,
+      "won": 7,
+      "draw": 1,
+      "lost": 2,
+      "points": 22,
+      "goalsFor": 21,
+      "goalsAgainst": 10
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLWWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.8,
+      "away": 1.4,
+      "total": 2.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.0,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "table": {
+     "total": {
+      "position": 4,
+      "playedGames": 10,
+      "won": 7,
+      "draw": 0,
+      "lost": 3,
+      "points": 21,
+      "goalsFor": 32,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWLWWW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.5,
+      "away": 2.25,
+      "total": 3.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 2.75,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 25,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 83,
+      "away": 75,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 75,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-16",
+     "home": "Freiburg",
+     "away": "RB Leipzig",
+     "score": "4-1"
+    },
+    {
+     "date": "2026-01-14",
+     "home": "RB Leipzig",
+     "away": "Freiburg",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-03-08",
+     "home": "Freiburg",
+     "away": "RB Leipzig",
+     "score": "0-0"
+    },
+    {
+     "date": "2024-10-26",
+     "home": "RB Leipzig",
+     "away": "Freiburg",
+     "score": "3-1"
+    },
+    {
+     "date": "2024-04-06",
+     "home": "Freiburg",
+     "away": "RB Leipzig",
+     "score": "1-4"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Bundesliga",
+   "fixtureId": 565871,
+   "kickoff": "2026-11-29T19:30:00+03:00",
+   "matchday": 11,
+   "home": {
+    "id": 2,
+    "name": "Hoffenheim",
+    "fullName": "TSG 1899 Hoffenheim",
+    "table": {
+     "total": {
+      "position": 15,
+      "playedGames": 10,
+      "won": 4,
+      "draw": 0,
+      "lost": 6,
+      "points": 12,
+      "goalsFor": 16,
+      "goalsAgainst": 18
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWWLWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.2,
+      "away": 1.0,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 1.6,
+      "away": 2.0,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 60,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 16,
+    "name": "Augsburg",
+    "fullName": "FC Augsburg",
+    "table": {
+     "total": {
+      "position": 14,
+      "playedGames": 10,
+      "won": 3,
+      "draw": 3,
+      "lost": 4,
+      "points": 12,
+      "goalsFor": 23,
+      "goalsAgainst": 21
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLDLLW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 2.75,
+      "total": 2.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.33,
+      "away": 3.25,
+      "total": 2.1
+     },
+     "cleanSheetPct": {
+      "home": 17,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 83,
+      "away": 100,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 83,
+      "away": 100,
+      "total": 90
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-10",
+     "home": "Augsburg",
+     "away": "Hoffenheim",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-11-29",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "score": "3-0"
+    },
+    {
+     "date": "2025-03-29",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-11-10",
+     "home": "Augsburg",
+     "away": "Hoffenheim",
+     "score": "0-0"
+    },
+    {
+     "date": "2024-04-07",
+     "home": "Hoffenheim",
+     "away": "Augsburg",
+     "score": "3-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Bundesliga",
+   "fixtureId": 565872,
+   "kickoff": "2026-11-29T21:30:00+03:00",
+   "matchday": 11,
+   "home": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "table": {
+     "total": {
+      "position": 1,
+      "playedGames": 10,
+      "won": 7,
+      "draw": 3,
+      "lost": 0,
+      "points": 24,
+      "goalsFor": 17,
+      "goalsAgainst": 7
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WDWWWD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.75,
+      "away": 1.0,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 0.83,
+      "total": 0.9
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 33,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 75,
+      "away": 33,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 50,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 3,
+    "name": "Leverkusen",
+    "fullName": "Bayer 04 Leverkusen",
+    "table": {
+     "total": {
+      "position": 5,
+      "playedGames": 10,
+      "won": 6,
+      "draw": 1,
+      "lost": 3,
+      "points": 19,
+      "goalsFor": 24,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWLLWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.8,
+      "away": 2.0,
+      "total": 2.4
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 2.4,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 0,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 100,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-11",
+     "home": "Dortmund",
+     "away": "Leverkusen",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-11-29",
+     "home": "Leverkusen",
+     "away": "Dortmund",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-05-11",
+     "home": "Leverkusen",
+     "away": "Dortmund",
+     "score": "2-4"
+    },
+    {
+     "date": "2025-01-10",
+     "home": "Dortmund",
+     "away": "Leverkusen",
+     "score": "2-3"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Ligue 1",
+   "fixtureId": 559619,
+   "kickoff": "2026-11-29T17:00:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 519,
+    "name": "Auxerre",
+    "fullName": "AJ Auxerre",
+    "table": {
+     "total": {
+      "position": 15,
+      "playedGames": 11,
+      "won": 3,
+      "draw": 2,
+      "lost": 6,
+      "points": 11,
+      "goalsFor": 14,
+      "goalsAgainst": 25
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWDLLD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 1.4,
+      "total": 1.2
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 2.8,
+      "total": 2.0
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 100,
+      "total": 80
+     }
+    }
+   },
+   "away": {
+    "id": 516,
+    "name": "Marseille",
+    "fullName": "Olympique de Marseille",
+    "table": {
+     "total": {
+      "position": 7,
+      "playedGames": 11,
+      "won": 6,
+      "draw": 0,
+      "lost": 5,
+      "points": 18,
+      "goalsFor": 24,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWWWWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.2,
+      "away": 1.8,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 2.2,
+      "away": 1.2,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 40,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 40,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-13",
+     "home": "Marseille",
+     "away": "Auxerre",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-11-01",
+     "home": "Auxerre",
+     "away": "Marseille",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-02-22",
+     "home": "Auxerre",
+     "away": "Marseille",
+     "score": "3-0"
+    },
+    {
+     "date": "2024-11-08",
+     "home": "Marseille",
+     "away": "Auxerre",
+     "score": "1-3"
+    },
+    {
+     "date": "2023-04-30",
+     "home": "Marseille",
+     "away": "Auxerre",
+     "score": "2-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Ligue 1",
+   "fixtureId": 559618,
+   "kickoff": "2026-11-29T19:15:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 511,
+    "name": "Toulouse",
+    "fullName": "Toulouse FC",
+    "table": {
+     "total": {
+      "position": 12,
+      "playedGames": 11,
+      "won": 3,
+      "draw": 5,
+      "lost": 3,
+      "points": 14,
+      "goalsFor": 16,
+      "goalsAgainst": 15
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWDLWD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 1.67,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.5,
+      "total": 1.3
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 50,
+      "away": 17,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 529,
+    "name": "Stade Rennais",
+    "fullName": "Stade Rennais FC 1901",
+    "table": {
+     "total": {
+      "position": 10,
+      "playedGames": 11,
+      "won": 5,
+      "draw": 2,
+      "lost": 4,
+      "points": 17,
+      "goalsFor": 22,
+      "goalsAgainst": 22
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLWLLD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.4,
+      "away": 1.6,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 3.0,
+      "total": 2.0
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 80,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 80,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-28",
+     "home": "Stade Rennais",
+     "away": "Toulouse",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-10-29",
+     "home": "Toulouse",
+     "away": "Stade Rennais",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-05-03",
+     "home": "Toulouse",
+     "away": "Stade Rennais",
+     "score": "2-1"
+    },
+    {
+     "date": "2024-11-10",
+     "home": "Stade Rennais",
+     "away": "Toulouse",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-04-13",
+     "home": "Stade Rennais",
+     "away": "Toulouse",
+     "score": "1-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Ligue 1",
+   "fixtureId": 559615,
+   "kickoff": "2026-11-29T22:45:00+03:00",
+   "matchday": 12,
+   "home": {
+    "id": 523,
+    "name": "Olympique Lyon",
+    "fullName": "Olympique Lyonnais",
+    "table": {
+     "total": {
+      "position": 5,
+      "playedGames": 11,
+      "won": 6,
+      "draw": 2,
+      "lost": 3,
+      "points": 20,
+      "goalsFor": 16,
+      "goalsAgainst": 9
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWLWLW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.4,
+      "away": 0.4,
+      "total": 1.4
+     },
+     "goalsAgainstAvg": {
+      "home": 0.6,
+      "away": 1.2,
+      "total": 0.9
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 60,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 20,
+      "total": 40
+     }
+    }
+   },
+   "away": {
+    "id": 548,
+    "name": "Monaco",
+    "fullName": "AS Monaco FC",
+    "table": {
+     "total": {
+      "position": 9,
+      "playedGames": 11,
+      "won": 4,
+      "draw": 5,
+      "lost": 2,
+      "points": 17,
+      "goalsFor": 14,
+      "goalsAgainst": 12
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLDLDD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.6,
+      "away": 1.0,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.4,
+      "total": 1.2
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 80,
+      "total": 80
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-22",
+     "home": "Olympique Lyon",
+     "away": "Monaco",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-01-03",
+     "home": "Monaco",
+     "away": "Olympique Lyon",
+     "score": "1-3"
+    },
+    {
+     "date": "2025-05-10",
+     "home": "Monaco",
+     "away": "Olympique Lyon",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-08-24",
+     "home": "Olympique Lyon",
+     "away": "Monaco",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-04-28",
+     "home": "Olympique Lyon",
+     "away": "Monaco",
+     "score": "3-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}
