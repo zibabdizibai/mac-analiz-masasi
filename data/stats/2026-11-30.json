@@ -1,0 +1,455 @@
+{
+ "day": "2026-11-30",
+ "generatedAt": 1796003817718,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "La Liga",
+   "fixtureId": 564763,
+   "kickoff": "2026-11-30T23:00:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 80,
+    "name": "Espanyol",
+    "fullName": "RCD Espanyol de Barcelona",
+    "table": {
+     "total": {
+      "position": 12,
+      "playedGames": 13,
+      "won": 4,
+      "draw": 3,
+      "lost": 6,
+      "points": 15,
+      "goalsFor": 14,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLLWDW",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.5,
+      "away": 1.17,
+      "total": 0.9
+     },
+     "goalsAgainstAvg": {
+      "home": 1.25,
+      "away": 0.83,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 50,
+      "away": 0,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 82,
+    "name": "Getafe",
+    "fullName": "Getafe CF",
+    "table": {
+     "total": {
+      "position": 18,
+      "playedGames": 13,
+      "won": 3,
+      "draw": 3,
+      "lost": 7,
+      "points": 12,
+      "goalsFor": 8,
+      "goalsAgainst": 21
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDLWLL",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.17,
+      "away": 0.0,
+      "total": 0.7
+     },
+     "goalsAgainstAvg": {
+      "home": 1.17,
+      "away": 2.5,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 17,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 17,
+      "away": 100,
+      "total": 50
+     },
+     "over25Pct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 67,
+      "away": 0,
+      "total": 40
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-21",
+     "home": "Espanyol",
+     "away": "Getafe",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-12-13",
+     "home": "Getafe",
+     "away": "Espanyol",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-04-18",
+     "home": "Espanyol",
+     "away": "Getafe",
+     "score": "1-0"
+    },
+    {
+     "date": "2024-12-09",
+     "home": "Getafe",
+     "away": "Espanyol",
+     "score": "1-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558516,
+   "kickoff": "2026-11-30T20:30:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 5890,
+    "name": "Lecce",
+    "fullName": "US Lecce",
+    "table": {
+     "total": {
+      "position": 15,
+      "playedGames": 12,
+      "won": 3,
+      "draw": 1,
+      "lost": 8,
+      "points": 10,
+      "goalsFor": 12,
+      "goalsAgainst": 25
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLLDL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.25,
+      "away": 0.83,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 2.0,
+      "away": 2.17,
+      "total": 2.1
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 17,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 75,
+      "away": 67,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 33,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 102,
+    "name": "Atalanta",
+    "fullName": "Atalanta BC",
+    "table": {
+     "total": {
+      "position": 12,
+      "playedGames": 12,
+      "won": 4,
+      "draw": 3,
+      "lost": 5,
+      "points": 15,
+      "goalsFor": 21,
+      "goalsAgainst": 24
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDDLWD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.4,
+      "away": 1.2,
+      "total": 1.8
+     },
+     "goalsAgainstAvg": {
+      "home": 2.8,
+      "away": 1.8,
+      "total": 2.3
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 60,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-06",
+     "home": "Lecce",
+     "away": "Atalanta",
+     "score": "0-3"
+    },
+    {
+     "date": "2025-09-14",
+     "home": "Atalanta",
+     "away": "Lecce",
+     "score": "4-1"
+    },
+    {
+     "date": "2025-04-27",
+     "home": "Atalanta",
+     "away": "Lecce",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-08-19",
+     "home": "Lecce",
+     "away": "Atalanta",
+     "score": "0-4"
+    },
+    {
+     "date": "2024-05-18",
+     "home": "Lecce",
+     "away": "Atalanta",
+     "score": "0-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558510,
+   "kickoff": "2026-11-30T22:45:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 104,
+    "name": "Cagliari",
+    "fullName": "Cagliari Calcio",
+    "table": {
+     "total": {
+      "position": 11,
+      "playedGames": 12,
+      "won": 5,
+      "draw": 1,
+      "lost": 6,
+      "points": 16,
+      "goalsFor": 10,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLLLWL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.75,
+      "away": 1.0,
+      "total": 0.9
+     },
+     "goalsAgainstAvg": {
+      "home": 0.75,
+      "away": 2.17,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 17,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 0,
+      "away": 67,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     }
+    }
+   },
+   "away": {
+    "id": 98,
+    "name": "Milan",
+    "fullName": "AC Milan",
+    "table": {
+     "total": {
+      "position": 5,
+      "playedGames": 12,
+      "won": 8,
+      "draw": 3,
+      "lost": 1,
+      "points": 27,
+      "goalsFor": 28,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWLWWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.2,
+      "away": 1.6,
+      "total": 2.4
+     },
+     "goalsAgainstAvg": {
+      "home": 1.6,
+      "away": 1.0,
+      "total": 1.3
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 40,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 80,
+      "total": 80
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-24",
+     "home": "Milan",
+     "away": "Cagliari",
+     "score": "1-2"
+    },
+    {
+     "date": "2026-01-02",
+     "home": "Cagliari",
+     "away": "Milan",
+     "score": "0-1"
+    },
+    {
+     "date": "2025-01-11",
+     "home": "Milan",
+     "away": "Cagliari",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-11-09",
+     "home": "Cagliari",
+     "away": "Milan",
+     "score": "3-3"
+    },
+    {
+     "date": "2024-05-11",
+     "home": "Milan",
+     "away": "Cagliari",
+     "score": "5-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}
