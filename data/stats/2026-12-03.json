@@ -1,0 +1,159 @@
+{
+ "day": "2026-12-03",
+ "generatedAt": 1796227605951,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560662,
+   "kickoff": "2026-12-03T23:00:00+03:00",
+   "matchday": 13,
+   "home": {
+    "id": 73,
+    "name": "Tottenham",
+    "fullName": "Tottenham Hotspur FC",
+    "table": {
+     "total": {
+      "position": 8,
+      "playedGames": 12,
+      "won": 5,
+      "draw": 3,
+      "lost": 4,
+      "points": 18,
+      "goalsFor": 14,
+      "goalsAgainst": 11
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWWLWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.8,
+      "away": 1.0,
+      "total": 1.4
+     },
+     "goalsAgainstAvg": {
+      "home": 0.8,
+      "away": 0.4,
+      "total": 0.6
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     }
+    }
+   },
+   "away": {
+    "id": 63,
+    "name": "Fulham",
+    "fullName": "Fulham FC",
+    "table": {
+     "total": {
+      "position": 17,
+      "playedGames": 12,
+      "won": 2,
+      "draw": 5,
+      "lost": 5,
+      "points": 11,
+      "goalsFor": 12,
+      "goalsAgainst": 15
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWDDDL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.2,
+      "away": 0.8,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.4,
+      "away": 0.8,
+      "total": 1.1
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-01",
+     "home": "Fulham",
+     "away": "Tottenham",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-11-29",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-03-16",
+     "home": "Fulham",
+     "away": "Tottenham",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-12-01",
+     "home": "Tottenham",
+     "away": "Fulham",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-03-16",
+     "home": "Fulham",
+     "away": "Tottenham",
+     "score": "3-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}
