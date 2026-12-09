@@ -1,0 +1,1063 @@
+{
+ "day": "2026-12-09",
+ "generatedAt": 1796791791995,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "La Liga",
+   "fixtureId": 564698,
+   "kickoff": "2026-12-09T22:00:00+03:00",
+   "matchday": 8,
+   "home": {
+    "id": 87,
+    "name": "Rayo Vallecano",
+    "fullName": "Rayo Vallecano de Madrid",
+    "table": {
+     "total": {
+      "position": 13,
+      "playedGames": 14,
+      "won": 5,
+      "draw": 3,
+      "lost": 6,
+      "points": 18,
+      "goalsFor": 18,
+      "goalsAgainst": 23
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LWLLWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.4,
+      "away": 0.8,
+      "total": 1.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 1.4,
+      "total": 1.3
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 20,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 77,
+    "name": "Athletic",
+    "fullName": "Athletic Club",
+    "table": {
+     "total": {
+      "position": 8,
+      "playedGames": 14,
+      "won": 5,
+      "draw": 5,
+      "lost": 4,
+      "points": 20,
+      "goalsFor": 20,
+      "goalsAgainst": 16
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WWDLWD",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.33,
+      "away": 1.5,
+      "total": 1.4
+     },
+     "goalsAgainstAvg": {
+      "home": 0.67,
+      "away": 1.75,
+      "total": 1.1
+     },
+     "cleanSheetPct": {
+      "home": 33,
+      "away": 25,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 33,
+      "away": 25,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 75,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-28",
+     "home": "Rayo Vallecano",
+     "away": "Athletic",
+     "score": "1-1"
+    },
+    {
+     "date": "2025-08-25",
+     "home": "Athletic",
+     "away": "Rayo Vallecano",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-04-13",
+     "home": "Athletic",
+     "away": "Rayo Vallecano",
+     "score": "3-1"
+    },
+    {
+     "date": "2024-12-01",
+     "home": "Rayo Vallecano",
+     "away": "Athletic",
+     "score": "1-2"
+    },
+    {
+     "date": "2024-05-25",
+     "home": "Rayo Vallecano",
+     "away": "Athletic",
+     "score": "0-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575422,
+   "kickoff": "2026-12-09T20:45:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "table": null,
+    "stats": {
+     "form": "LWDWLW",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.25,
+      "away": 2.0,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 1.75,
+      "away": 1.33,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "table": null,
+    "stats": {
+     "form": "WLWWWL",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.17,
+      "away": 3.0,
+      "total": 2.5
+     },
+     "goalsAgainstAvg": {
+      "home": 0.17,
+      "away": 1.5,
+      "total": 0.7
+     },
+     "cleanSheetPct": {
+      "home": 83,
+      "away": 0,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 50,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 17,
+      "away": 50,
+      "total": 30
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575423,
+   "kickoff": "2026-12-09T20:45:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "table": null,
+    "stats": {
+     "form": "LLLLL",
+     "sample": {
+      "home": 2,
+      "away": 3,
+      "total": 5
+     },
+     "goalsForAvg": {
+      "home": 0.0,
+      "away": 0.33,
+      "total": 0.2
+     },
+     "goalsAgainstAvg": {
+      "home": 2.5,
+      "away": 4.67,
+      "total": 3.8
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 100,
+      "away": 67,
+      "total": 80
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 100,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 0,
+      "away": 33,
+      "total": 20
+     }
+    }
+   },
+   "away": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "table": null,
+    "stats": {
+     "form": "DWLLL",
+     "sample": {
+      "home": 3,
+      "away": 2,
+      "total": 5
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 0.5,
+      "total": 0.8
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.0,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 67,
+      "away": 50,
+      "total": 60
+     },
+     "over25Pct": {
+      "home": 33,
+      "away": 0,
+      "total": 20
+     },
+     "bttsPct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575280,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "table": null,
+    "stats": {
+     "form": "WDDDDD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 1.5,
+      "total": 1.5
+     },
+     "goalsAgainstAvg": {
+      "home": 0.75,
+      "away": 1.17,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 17,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 83,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "table": null,
+    "stats": {
+     "form": "WWWLWD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.0,
+      "away": 2.67,
+      "total": 2.8
+     },
+     "goalsAgainstAvg": {
+      "home": 1.25,
+      "away": 0.67,
+      "total": 0.9
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 50,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 83,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 50,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2025-04-16",
+     "home": "Real Madrid",
+     "away": "Arsenal",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-04-08",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "score": "3-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575286,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "table": null,
+    "stats": {
+     "form": "WWWDLW",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 1.17,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 0.67,
+      "total": 0.8
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 17,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 75,
+      "away": 33,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 50,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "table": null,
+    "stats": {
+     "form": "WWDWWD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.2,
+      "away": 2.8,
+      "total": 2.5
+     },
+     "goalsAgainstAvg": {
+      "home": 0.2,
+      "away": 2.2,
+      "total": 1.2
+     },
+     "cleanSheetPct": {
+      "home": 80,
+      "away": 40,
+      "total": 60
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 20,
+      "away": 60,
+      "total": 40
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-01-28",
+     "home": "Dortmund",
+     "away": "Inter",
+     "score": "0-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575290,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "table": null,
+    "stats": {
+     "form": "LWWLWW",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.25,
+      "away": 2.33,
+      "total": 2.7
+     },
+     "goalsAgainstAvg": {
+      "home": 0.75,
+      "away": 1.83,
+      "total": 1.4
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 17,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 75,
+      "away": 83,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 83,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "table": null,
+    "stats": {
+     "form": "LWWWLL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.8,
+      "away": 2.0,
+      "total": 1.9
+     },
+     "goalsAgainstAvg": {
+      "home": 2.0,
+      "away": 1.0,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 40,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2025-12-09",
+     "home": "PSV",
+     "away": "Atleti",
+     "score": "2-3"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575295,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "table": null,
+    "stats": {
+     "form": "WWWDWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.4,
+      "away": 1.8,
+      "total": 2.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.6,
+      "total": 1.3
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 80,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 60,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "table": null,
+    "stats": {
+     "form": "WWWWWD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.5,
+      "away": 1.67,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 0.5,
+      "away": 1.17,
+      "total": 0.9
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 0,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 25,
+      "away": 67,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2021-11-24",
+     "home": "Liverpool",
+     "away": "Porto",
+     "score": "2-0"
+    },
+    {
+     "date": "2021-09-28",
+     "home": "Porto",
+     "away": "Liverpool",
+     "score": "1-5"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575315,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "table": null,
+    "stats": {
+     "form": "LLDLWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.0,
+      "away": 1.8,
+      "total": 1.4
+     },
+     "goalsAgainstAvg": {
+      "home": 2.8,
+      "away": 2.0,
+      "total": 2.4
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 80,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "table": null,
+    "stats": {
+     "form": "LWLDW",
+     "sample": {
+      "home": 3,
+      "away": 2,
+      "total": 5
+     },
+     "goalsForAvg": {
+      "home": 0.67,
+      "away": 1.5,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 0.0,
+      "away": 4.5,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 100,
+      "away": 0,
+      "total": 60
+     },
+     "failedToScorePct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 0,
+      "away": 100,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 0,
+      "away": 50,
+      "total": 20
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575317,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "table": null,
+    "stats": {
+     "form": "LLWWL",
+     "sample": {
+      "home": 2,
+      "away": 3,
+      "total": 5
+     },
+     "goalsForAvg": {
+      "home": 3.5,
+      "away": 1.0,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 3.0,
+      "away": 1.33,
+      "total": 2.0
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 67,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 33,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     }
+    }
+   },
+   "away": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "table": null,
+    "stats": {
+     "form": "DLDWW",
+     "sample": {
+      "home": 3,
+      "away": 2,
+      "total": 5
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 0.5,
+      "total": 1.4
+     },
+     "goalsAgainstAvg": {
+      "home": 1.67,
+      "away": 3.0,
+      "total": 2.2
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 50,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 50,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 67,
+      "away": 50,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 0,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Şampiyonlar Ligi",
+   "fixtureId": 575322,
+   "kickoff": "2026-12-09T23:00:00+03:00",
+   "matchday": 6,
+   "home": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "table": null,
+    "stats": {
+     "form": "LWDLDL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 1.0,
+      "total": 1.2
+     },
+     "goalsAgainstAvg": {
+      "home": 1.5,
+      "away": 2.0,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 67,
+      "total": 40
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 33,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 33,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "table": null,
+    "stats": {
+     "form": "DWLWLD",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.17,
+      "away": 1.0,
+      "total": 1.1
+     },
+     "goalsAgainstAvg": {
+      "home": 1.33,
+      "away": 1.0,
+      "total": 1.2
+     },
+     "cleanSheetPct": {
+      "home": 17,
+      "away": 25,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 17,
+      "away": 25,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 33,
+      "away": 50,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 67,
+      "away": 75,
+      "total": 70
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}

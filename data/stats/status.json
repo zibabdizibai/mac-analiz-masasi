@@ -1,17 +1,17 @@
 {
- "at": 1796712509008,
- "day": "2026-12-08",
+ "at": 1796791791995,
+ "day": "2026-12-09",
  "source": "football-data.org",
- "matches": 9,
+ "matches": 10,
  "perLeague": {
   "Premier Lig": 0,
   "Eredivisie": 0,
-  "La Liga": 0,
+  "La Liga": 1,
   "Serie A": 0,
   "Bundesliga": 0,
   "Ligue 1": 0,
   "Şampiyonlar Ligi": 9
  },
- "calls": 34,
+ "calls": 38,
  "errors": []
 }
