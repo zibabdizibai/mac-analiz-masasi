@@ -1,0 +1,563 @@
+{
+ "day": "2026-12-18",
+ "generatedAt": 1797550736122,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "Eredivisie",
+   "fixtureId": 558794,
+   "kickoff": "2026-12-18T22:00:00+03:00",
+   "matchday": 17,
+   "home": {
+    "id": 1912,
+    "name": "Telstar",
+    "fullName": "Telstar 1963",
+    "table": {
+     "total": {
+      "position": 16,
+      "playedGames": 16,
+      "won": 2,
+      "draw": 5,
+      "lost": 9,
+      "points": 11,
+      "goalsFor": 21,
+      "goalsAgainst": 34
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WDLLDL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.2,
+      "away": 1.0,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 2.4,
+      "away": 2.2,
+      "total": 2.3
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 60,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 100,
+      "away": 60,
+      "total": 80
+     }
+    }
+   },
+   "away": {
+    "id": 672,
+    "name": "Willem II",
+    "fullName": "Willem II Tilburg",
+    "table": {
+     "total": {
+      "position": 18,
+      "playedGames": 16,
+      "won": 1,
+      "draw": 5,
+      "lost": 10,
+      "points": 8,
+      "goalsFor": 14,
+      "goalsAgainst": 43
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDLDWD",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.6,
+      "away": 1.0,
+      "total": 0.8
+     },
+     "goalsAgainstAvg": {
+      "home": 1.6,
+      "away": 3.2,
+      "total": 2.4
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 20,
+      "away": 80,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558482,
+   "kickoff": "2026-12-18T20:30:00+03:00",
+   "matchday": 16,
+   "home": {
+    "id": 470,
+    "name": "Frosinone",
+    "fullName": "Frosinone Calcio",
+    "table": {
+     "total": {
+      "position": 6,
+      "playedGames": 15,
+      "won": 8,
+      "draw": 3,
+      "lost": 4,
+      "points": 27,
+      "goalsFor": 35,
+      "goalsAgainst": 26
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLLWDW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 3.6,
+      "away": 1.6,
+      "total": 2.6
+     },
+     "goalsAgainstAvg": {
+      "home": 1.4,
+      "away": 3.0,
+      "total": 2.2
+     },
+     "cleanSheetPct": {
+      "home": 40,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 80,
+      "away": 80,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 110,
+    "name": "Lazio",
+    "fullName": "SS Lazio",
+    "table": {
+     "total": {
+      "position": 1,
+      "playedGames": 15,
+      "won": 12,
+      "draw": 3,
+      "lost": 0,
+      "points": 39,
+      "goalsFor": 34,
+      "goalsAgainst": 13
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WDWWDW",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.33,
+      "away": 3.0,
+      "total": 2.6
+     },
+     "goalsAgainstAvg": {
+      "home": 1.0,
+      "away": 1.0,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 17,
+      "away": 25,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 100,
+      "away": 75,
+      "total": 90
+     },
+     "bttsPct": {
+      "home": 83,
+      "away": 75,
+      "total": 80
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2024-03-16",
+     "home": "Frosinone",
+     "away": "Lazio",
+     "score": "2-3"
+    },
+    {
+     "date": "2023-12-29",
+     "home": "Lazio",
+     "away": "Frosinone",
+     "score": "3-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Serie A",
+   "fixtureId": 558486,
+   "kickoff": "2026-12-18T22:45:00+03:00",
+   "matchday": 16,
+   "home": {
+    "id": 5890,
+    "name": "Lecce",
+    "fullName": "US Lecce",
+    "table": {
+     "total": {
+      "position": 15,
+      "playedGames": 15,
+      "won": 4,
+      "draw": 1,
+      "lost": 10,
+      "points": 13,
+      "goalsFor": 14,
+      "goalsAgainst": 28
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDLLWL",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.6,
+      "away": 1.2,
+      "total": 0.9
+     },
+     "goalsAgainstAvg": {
+      "home": 1.8,
+      "away": 1.8,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 60,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "table": {
+     "total": {
+      "position": 2,
+      "playedGames": 15,
+      "won": 10,
+      "draw": 4,
+      "lost": 1,
+      "points": 34,
+      "goalsFor": 43,
+      "goalsAgainst": 24
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWWDLD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.75,
+      "away": 2.5,
+      "total": 2.6
+     },
+     "goalsAgainstAvg": {
+      "home": 0.75,
+      "away": 2.17,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 75,
+      "away": 33,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 83,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 25,
+      "away": 67,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-21",
+     "home": "Lecce",
+     "away": "Inter",
+     "score": "0-2"
+    },
+    {
+     "date": "2026-01-14",
+     "home": "Inter",
+     "away": "Lecce",
+     "score": "1-0"
+    },
+    {
+     "date": "2025-01-26",
+     "home": "Lecce",
+     "away": "Inter",
+     "score": "0-4"
+    },
+    {
+     "date": "2024-08-24",
+     "home": "Inter",
+     "away": "Lecce",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-02-25",
+     "home": "Lecce",
+     "away": "Inter",
+     "score": "0-4"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Bundesliga",
+   "fixtureId": 565894,
+   "kickoff": "2026-12-18T22:30:00+03:00",
+   "matchday": 14,
+   "home": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "table": {
+     "total": {
+      "position": 4,
+      "playedGames": 13,
+      "won": 7,
+      "draw": 5,
+      "lost": 1,
+      "points": 26,
+      "goalsFor": 32,
+      "goalsAgainst": 13
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLDWLL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.75,
+      "away": 1.5,
+      "total": 1.6
+     },
+     "goalsAgainstAvg": {
+      "home": 2.0,
+      "away": 1.17,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 17,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 67,
+      "total": 70
+     }
+    }
+   },
+   "away": {
+    "id": 12,
+    "name": "Bremen",
+    "fullName": "SV Werder Bremen",
+    "table": {
+     "total": {
+      "position": 7,
+      "playedGames": 13,
+      "won": 5,
+      "draw": 4,
+      "lost": 4,
+      "points": 19,
+      "goalsFor": 25,
+      "goalsAgainst": 23
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLWDLL",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.33,
+      "away": 1.5,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.67,
+      "away": 1.75,
+      "total": 1.7
+     },
+     "cleanSheetPct": {
+      "home": 33,
+      "away": 0,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 17,
+      "away": 25,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 83,
+      "away": 75,
+      "total": 80
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 75,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-02-14",
+     "home": "Bremen",
+     "away": "Bayern",
+     "score": "0-3"
+    },
+    {
+     "date": "2025-09-26",
+     "home": "Bayern",
+     "away": "Bremen",
+     "score": "4-0"
+    },
+    {
+     "date": "2025-02-07",
+     "home": "Bayern",
+     "away": "Bremen",
+     "score": "3-0"
+    },
+    {
+     "date": "2024-09-21",
+     "home": "Bremen",
+     "away": "Bayern",
+     "score": "0-5"
+    },
+    {
+     "date": "2024-01-21",
+     "home": "Bayern",
+     "away": "Bremen",
+     "score": "0-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}
