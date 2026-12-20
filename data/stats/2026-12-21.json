@@ -1,0 +1,310 @@
+{
+ "day": "2026-12-21",
+ "generatedAt": 1797809462818,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560701,
+   "kickoff": "2026-12-21T23:00:00+03:00",
+   "matchday": 16,
+   "home": {
+    "id": 61,
+    "name": "Chelsea",
+    "fullName": "Chelsea FC",
+    "table": {
+     "total": {
+      "position": 9,
+      "playedGames": 15,
+      "won": 7,
+      "draw": 2,
+      "lost": 6,
+      "points": 23,
+      "goalsFor": 30,
+      "goalsAgainst": 27
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LLLWWD",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.17,
+      "away": 1.75,
+      "total": 2.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.33,
+      "away": 1.75,
+      "total": 1.5
+     },
+     "cleanSheetPct": {
+      "home": 33,
+      "away": 25,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 17,
+      "away": 25,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 67,
+      "away": 50,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     }
+    }
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "table": {
+     "total": {
+      "position": 11,
+      "playedGames": 15,
+      "won": 5,
+      "draw": 7,
+      "lost": 3,
+      "points": 22,
+      "goalsFor": 27,
+      "goalsAgainst": 23
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDWDDW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.4,
+      "away": 2.4,
+      "total": 1.9
+     },
+     "goalsAgainstAvg": {
+      "home": 1.2,
+      "away": 2.0,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 20,
+      "total": 20
+     },
+     "failedToScorePct": {
+      "home": 20,
+      "away": 40,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 40,
+      "away": 80,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 40,
+      "total": 60
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-04",
+     "home": "Aston Villa",
+     "away": "Chelsea",
+     "score": "1-4"
+    },
+    {
+     "date": "2025-12-27",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-02-22",
+     "home": "Aston Villa",
+     "away": "Chelsea",
+     "score": "2-1"
+    },
+    {
+     "date": "2024-12-01",
+     "home": "Chelsea",
+     "away": "Aston Villa",
+     "score": "3-0"
+    },
+    {
+     "date": "2024-04-27",
+     "home": "Aston Villa",
+     "away": "Chelsea",
+     "score": "2-2"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "La Liga",
+   "fixtureId": 564788,
+   "kickoff": "2026-12-21T23:00:00+03:00",
+   "matchday": 17,
+   "home": {
+    "id": 77,
+    "name": "Athletic",
+    "fullName": "Athletic Club",
+    "table": {
+     "total": {
+      "position": 8,
+      "playedGames": 16,
+      "won": 6,
+      "draw": 6,
+      "lost": 4,
+      "points": 24,
+      "goalsFor": 26,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLWDWD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.75,
+      "away": 2.0,
+      "total": 1.9
+     },
+     "goalsAgainstAvg": {
+      "home": 0.75,
+      "away": 1.33,
+      "total": 1.1
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "table": {
+     "total": {
+      "position": 4,
+      "playedGames": 16,
+      "won": 9,
+      "draw": 4,
+      "lost": 3,
+      "points": 31,
+      "goalsFor": 28,
+      "goalsAgainst": 23
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DWLWDD",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 0.75,
+      "away": 2.0,
+      "total": 1.5
+     },
+     "goalsAgainstAvg": {
+      "home": 0.75,
+      "away": 1.33,
+      "total": 1.1
+     },
+     "cleanSheetPct": {
+      "home": 25,
+      "away": 50,
+      "total": 40
+     },
+     "failedToScorePct": {
+      "home": 50,
+      "away": 17,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "bttsPct": {
+      "home": 50,
+      "away": 50,
+      "total": 50
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-03-22",
+     "home": "Athletic",
+     "away": "Real Betis",
+     "score": "2-1"
+    },
+    {
+     "date": "2025-08-31",
+     "home": "Real Betis",
+     "away": "Athletic",
+     "score": "1-2"
+    },
+    {
+     "date": "2025-02-02",
+     "home": "Real Betis",
+     "away": "Athletic",
+     "score": "2-2"
+    },
+    {
+     "date": "2024-11-03",
+     "home": "Athletic",
+     "away": "Real Betis",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-02-25",
+     "home": "Real Betis",
+     "away": "Athletic",
+     "score": "3-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}
