@@ -1,0 +1,455 @@
+{
+ "day": "2026-12-29",
+ "generatedAt": 1798513077411,
+ "source": "football-data.org",
+ "statsWindow": "son 10 resmi maç (tüm kulvarlar)",
+ "matches": [
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560716,
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "matchday": 18,
+   "home": {
+    "id": 322,
+    "name": "Hull City",
+    "fullName": "Hull City AFC",
+    "table": {
+     "total": {
+      "position": 9,
+      "playedGames": 17,
+      "won": 6,
+      "draw": 7,
+      "lost": 4,
+      "points": 25,
+      "goalsFor": 23,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WDWWLD",
+     "sample": {
+      "home": 6,
+      "away": 4,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 1.5,
+      "total": 1.5
+     },
+     "goalsAgainstAvg": {
+      "home": 0.83,
+      "away": 1.25,
+      "total": 1.0
+     },
+     "cleanSheetPct": {
+      "home": 33,
+      "away": 25,
+      "total": 30
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 25,
+      "total": 10
+     },
+     "over25Pct": {
+      "home": 17,
+      "away": 50,
+      "total": 30
+     },
+     "bttsPct": {
+      "home": 67,
+      "away": 50,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 341,
+    "name": "Leeds United",
+    "fullName": "Leeds United FC",
+    "table": {
+     "total": {
+      "position": 6,
+      "playedGames": 17,
+      "won": 7,
+      "draw": 6,
+      "lost": 4,
+      "points": 27,
+      "goalsFor": 22,
+      "goalsAgainst": 14
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WLWDWL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.25,
+      "away": 0.67,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 0.25,
+      "away": 1.17,
+      "total": 0.8
+     },
+     "cleanSheetPct": {
+      "home": 75,
+      "away": 33,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 83,
+      "total": 50
+     },
+     "over25Pct": {
+      "home": 75,
+      "away": 17,
+      "total": 40
+     },
+     "bttsPct": {
+      "home": 25,
+      "away": 17,
+      "total": 20
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2025-01-04",
+     "home": "Hull City",
+     "away": "Leeds United",
+     "score": "3-3"
+    },
+    {
+     "date": "2024-08-31",
+     "home": "Leeds United",
+     "away": "Hull City",
+     "score": "2-0"
+    },
+    {
+     "date": "2024-04-01",
+     "home": "Leeds United",
+     "away": "Hull City",
+     "score": "3-1"
+    },
+    {
+     "date": "2023-09-20",
+     "home": "Hull City",
+     "away": "Leeds United",
+     "score": "0-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560719,
+   "kickoff": "2026-12-29T22:30:00+03:00",
+   "matchday": 18,
+   "home": {
+    "id": 73,
+    "name": "Tottenham",
+    "fullName": "Tottenham Hotspur FC",
+    "table": {
+     "total": {
+      "position": 11,
+      "playedGames": 17,
+      "won": 6,
+      "draw": 5,
+      "lost": 6,
+      "points": 23,
+      "goalsFor": 18,
+      "goalsAgainst": 17
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WDDLLW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.4,
+      "away": 1.0,
+      "total": 1.2
+     },
+     "goalsAgainstAvg": {
+      "home": 0.4,
+      "away": 1.0,
+      "total": 0.7
+     },
+     "cleanSheetPct": {
+      "home": 60,
+      "away": 40,
+      "total": 50
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 40,
+      "total": 20
+     },
+     "over25Pct": {
+      "home": 0,
+      "away": 20,
+      "total": 10
+     },
+     "bttsPct": {
+      "home": 40,
+      "away": 20,
+      "total": 30
+     }
+    }
+   },
+   "away": {
+    "id": 397,
+    "name": "Brighton Hove",
+    "fullName": "Brighton & Hove Albion FC",
+    "table": {
+     "total": {
+      "position": 3,
+      "playedGames": 17,
+      "won": 10,
+      "draw": 3,
+      "lost": 4,
+      "points": 33,
+      "goalsFor": 36,
+      "goalsAgainst": 11
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "LDDWWW",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 0.83,
+      "total": 1.3
+     },
+     "goalsAgainstAvg": {
+      "home": 0.5,
+      "away": 0.67,
+      "total": 0.6
+     },
+     "cleanSheetPct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 67,
+      "total": 50
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 17,
+      "total": 30
+     },
+     "bttsPct": {
+      "home": 25,
+      "away": 0,
+      "total": 10
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-04-18",
+     "home": "Tottenham",
+     "away": "Brighton Hove",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-09-20",
+     "home": "Brighton Hove",
+     "away": "Tottenham",
+     "score": "2-2"
+    },
+    {
+     "date": "2025-05-25",
+     "home": "Tottenham",
+     "away": "Brighton Hove",
+     "score": "1-4"
+    },
+    {
+     "date": "2024-10-06",
+     "home": "Brighton Hove",
+     "away": "Tottenham",
+     "score": "3-2"
+    },
+    {
+     "date": "2024-02-10",
+     "home": "Tottenham",
+     "away": "Brighton Hove",
+     "score": "2-1"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  },
+  {
+   "league": "Premier Lig",
+   "fixtureId": 560720,
+   "kickoff": "2026-12-29T23:15:00+03:00",
+   "matchday": 18,
+   "home": {
+    "id": 62,
+    "name": "Everton",
+    "fullName": "Everton FC",
+    "table": {
+     "total": {
+      "position": 14,
+      "playedGames": 17,
+      "won": 4,
+      "draw": 6,
+      "lost": 7,
+      "points": 18,
+      "goalsFor": 18,
+      "goalsAgainst": 25
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "DLDLLL",
+     "sample": {
+      "home": 4,
+      "away": 6,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 1.5,
+      "away": 0.67,
+      "total": 1.0
+     },
+     "goalsAgainstAvg": {
+      "home": 1.5,
+      "away": 2.0,
+      "total": 1.8
+     },
+     "cleanSheetPct": {
+      "home": 0,
+      "away": 17,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 25,
+      "away": 33,
+      "total": 30
+     },
+     "over25Pct": {
+      "home": 50,
+      "away": 67,
+      "total": 60
+     },
+     "bttsPct": {
+      "home": 75,
+      "away": 50,
+      "total": 60
+     }
+    }
+   },
+   "away": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "table": {
+     "total": {
+      "position": 2,
+      "playedGames": 17,
+      "won": 10,
+      "draw": 4,
+      "lost": 3,
+      "points": 34,
+      "goalsFor": 34,
+      "goalsAgainst": 22
+     },
+     "form": null
+    },
+    "stats": {
+     "form": "WDLDWW",
+     "sample": {
+      "home": 5,
+      "away": 5,
+      "total": 10
+     },
+     "goalsForAvg": {
+      "home": 2.0,
+      "away": 1.4,
+      "total": 1.7
+     },
+     "goalsAgainstAvg": {
+      "home": 1.4,
+      "away": 1.8,
+      "total": 1.6
+     },
+     "cleanSheetPct": {
+      "home": 20,
+      "away": 0,
+      "total": 10
+     },
+     "failedToScorePct": {
+      "home": 0,
+      "away": 0,
+      "total": 0
+     },
+     "over25Pct": {
+      "home": 60,
+      "away": 80,
+      "total": 70
+     },
+     "bttsPct": {
+      "home": 80,
+      "away": 100,
+      "total": 90
+     }
+    }
+   },
+   "h2h": [
+    {
+     "date": "2026-05-04",
+     "home": "Everton",
+     "away": "Man City",
+     "score": "3-3"
+    },
+    {
+     "date": "2025-10-18",
+     "home": "Man City",
+     "away": "Everton",
+     "score": "2-0"
+    },
+    {
+     "date": "2025-04-19",
+     "home": "Everton",
+     "away": "Man City",
+     "score": "0-2"
+    },
+    {
+     "date": "2024-12-26",
+     "home": "Man City",
+     "away": "Everton",
+     "score": "1-1"
+    },
+    {
+     "date": "2024-02-10",
+     "home": "Man City",
+     "away": "Everton",
+     "score": "2-0"
+    }
+   ],
+   "note": "Sakatlık verisi bu kaynakta yok; haberlerden kontrol edin."
+  }
+ ]
+}
